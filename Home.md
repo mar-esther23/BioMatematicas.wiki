@@ -1,0 +1,1 @@
+Material para un curso introductorio de Biología Matemática, enfocado a alumnos de primer semestre de carreras del área de ciencias biológicas y de la salud.
