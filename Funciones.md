@@ -40,7 +40,7 @@ Best-fitting line through a set of data points by reducing the residues.
 
 $$m=\dfrac{\sum(x_i-\overline{x})\sum(y_i-\overline{y})}{\sum(x_i-\overline{x})^2}$$
 and
-$$b=\overline{y}-m\dot \overline{x}$$
+$$b=\overline{y}-m \overline{x}$$
 
 
 $$m = \dfrac{n\sum(x_n y_n)-\sum x_n \sum y_n}{n \sum x_n^2 - (\sum x_n)^2}$$
