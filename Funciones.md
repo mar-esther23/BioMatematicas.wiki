@@ -37,14 +37,12 @@ The function grows at a constant rate
 
 ### Least squares
 Best-fitting line through a set of data points by reducing the residues.
-
-$$m=\dfrac{\sum(x_i-\overline{x})\sum(y_i-\overline{y})}{\sum(x_i-\overline{x})^2}$$
+$$m
+=\dfrac{\sum(x_n-\overline{x})\sum(y_n-\overline{y})}{\sum(x_n-\overline{x})^2}
+=\dfrac{n\sum(x_n y_n)-\sum x_n \sum y_n}{n \sum x_n^2 - (\sum x_n)^2}
+$$
 and
 $$b=\overline{y}-m \overline{x}$$
-
-
-$$m = \dfrac{n\sum(x_n y_n)-\sum x_n \sum y_n}{n \sum x_n^2 - (\sum x_n)^2}$$
-$$c = \dfrac{\sum y_n-m \sum x_n}{n}$$
 The residual is given by
 $$e_n=y_{observed}-y_{predicted}$$
 
