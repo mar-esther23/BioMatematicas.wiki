@@ -46,9 +46,38 @@ and
 $$b=\overline{y}-m \overline{x}$$
 
 The residual is given by
-$$e_n=y_{observed}-y_{predicted}$$
+$$e_i=y_{i-observed}-y_{i-predicted}$$
 
+## Polynomials
+$$P(x)=a_nx^n+a_{n-1}x^{n-1}+...a_2x^2+a_1x+a_0$$
+where the degree $n$ is nonnegative integer and the coefficients are $a_0$, $a_1$,..., $a_n$.
 
+#ToDo: how to plot
 
+## Power Functions
+$$f(x)=x^p$$
 
+$p$ can be:
+* p = n, where n is a positive integer -> polynomial
+* p = 1/n, where n is a positive integer -> root
+* p = -1 reciprocal function $f(x)=1/x$
+
+#ToDo Add examples
+
+## Rational Functios
+$$f(x)=\dfrac{P(x)}{Q(x)}$$ where $P$ and $Q$ are polynomials.
+
+## Algebraic Functions
+An algebraic function is one that can be constructed using algebraic operations (such as addition, subtraction, multiplication, division, and taking roots) starting with polynomials.
+
+## Trigonometric Functions
+$\sin$, $\cos$, $\tan$
+
+## Exponential Functions
+$$f(x)=b^x$$
+where the base $b$ is a positive constant
+
+## Logarithmic Functions
+$$f(x)=\log_b x$$, where the base b is a positive constant,
+inverse of exponential function
 
