@@ -39,6 +39,7 @@ The function grows at a constant rate
 Best-fitting line through a set of data points by reducing the residues.
 
 $$m=\dfrac{\sum(x_i-\overline{x})\sum(y_i-\overline{y})}{\sum(x_i-\overline{x})^2}$$
+and
 $$b=\overline{y}-m\dot \overline{x}$$
 
 
