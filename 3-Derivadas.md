@@ -86,8 +86,8 @@ $$y'=\dfrac{2y-x^2}{y^2-2x}$$
 - Indeterminate form: $\frac{\pm\infty}{\pm\infty}$ or $\frac{0}{0}$ or $0\times \infty$
 $$\lim_{x\to c}\frac{f(x)}{g(x)}=\lim_{x\to c}\frac{f'(x)}{g'(x)}$$
 - Compare rate of change between two functions
-    - $f(x)$ approaches infinity more quickly than $g(x)$ if $$\lim_{x\to \infty}\frac{f(x)}{g(x)}=\infty$
-    - $f(x)$ approaches infinity more slowly than $g(x)$ if $$\lim_{x\to \infty}\frac{f(x)}{g(x)}=0$
+    - $f(x)$ approaches infinity more quickly than $g(x)$ if $\lim_{x\to \infty}\frac{f(x)}{g(x)}=\infty$
+    - $f(x)$ approaches infinity more slowly than $g(x)$ if $\lim_{x\to \infty}\frac{f(x)}{g(x)}=0$
 - Indeterminate products $fg=\frac{f}{1/g}$
 - Indeterminate differences $f-g=[f(x)-g(x)]$
 
