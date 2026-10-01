@@ -17,10 +17,6 @@ A function $f$ is differentiable at a if $f'(a)$ exists. It is differentiable on
 $$(f')=f''=\frac{d}{dx}(\frac{dy}{dx})=\frac{d^y}{dx^2}$$
 $$y^{(n)}=f^{(n)}=\dfrac{d^ny}{dx^n}$$
 
-## Information given by a derivate
-- If $f'(x)>0$ on an interval, then $f$ is increasing on that interval.
-- If $f'(x)<0$ on an interval, then $f$ is decreasing on that interval.
-
 # Basic Differentiation Rules
 
 ## Fundamental Rules
@@ -56,3 +52,56 @@ Implicit differentiation consists on differentiating both sides of the equation 
 $$\dfrac{d}{dx}(x^3+y^3)=\dfrac{d}{dx}(6xy)$$  
 $$3x^2+3y^2y'=6xy'+6y$$
 $$y'=\dfrac{2y-x^2}{y^2-2x}$$
+
+
+# Applications
+## Maximum and minimum
+- absolute maximum value of $f$ on $D$ if $f(c)\ge f(x)$ for all $x$ in $D$.
+- absolute minimum value of $f$ on $D$ if $f(c)\le f(x)$ for all $x$ in $D$.
+- local maximum value of $f$ if  $f(c)\ge f(x)$ when $x$ is near $c$.
+- local minimum value of $f$ if  $f(c)\le f(x)$ when $x$ is near $c$
+- **Extreme Value Theorem** If $f$ is continuous on a closed interval $[a,b]$, then $f$ attains an absolute maximum value $f(c)$ and an absolute minimum value $f(d)$ at some numbers $c$ and $d$ in $[a,b]$.
+- **Fermat's Theorem** If $f$ has a local maximum or minimum at $c$, and if $f'(c)$ exists, then $f'(c)=0$.
+- A **critical number** of a function $f$ is a number $c$ in the domain of f such that either $f'(c)=0$ or $f'(c)$ does not exist.
+
+## Shape of a graph
+- **Mean Value Theorem** If $f$ is a differentiable function on the interval $[a,b]$, then there exists a number $c$ between $a$ and $b$ such that $f'(c)=\dfrac{f(b)-f(a)}{b-a}$
+- If $f'(x)>0$ on an interval, then $f$ is increasing on that interval.
+- If $f'(x)<0$ on an interval, then $f$ is decreasing on that interval.
+
+- **First Derivative Test** Suppose that $c$ is a critical number of a continuous function $f$.
+    - If $f'$ changes from positive to negative at $c$, then $f$ has a local maximum at $c$.
+    - If $f'$ changes from negative to positive at $c$, then $f$ has a local minimum at $c$.
+    - If $f'$ does not change sign at $c$, then $f$ has no local maximum or minimum at $c$.
+
+- **Concavity Test**
+    - If $f''(x)>0$ for all $x$ in $I$, then the graph of $f$ is concave upward on $I$.
+    - If $f''(x)c0$ for all $x$ in $I$, then the graph of $f$ is concave downward on $I$.
+
+- **The Second Derivative Test** Suppose $f''$ is continuous near $c$.
+    - If $f'(c)=0$ and $f''(c)>0$, then $f$ has a local minimum at $c$.
+    - If $f'(c)=0$ and $f''(c)<0$, then $f$ has a local maximum at $c$.
+
+# L'Hospital's Rule:
+- Indeterminate form: $\frac{\pm\infty}{\pm\infty}$ or $\frac{0}{0}$ or $0\times \infty$
+$$\lim_{x\to c}\frac{f(x)}{g(x)}=\lim_{x\to c}\frac{f'(x)}{g'(x)}$$
+- Compare rate of change between two functions
+    - $f(x)$ approaches infinity more quickly than $g(x)$ if $$\lim_{x\to \infty}\frac{f(x)}{g(x)}=\infty$
+    - $f(x)$ approaches infinity more slowly than $g(x)$ if $$\lim_{x\to \infty}\frac{f(x)}{g(x)}=0$
+- Indeterminate products $fg=\frac{f}{1/g}$
+- Indeterminate differences $f-g=[f(x)-g(x)]$
+
+# Optimization problems
+Minimize or maximize function
+
+Steps:
+1. Understand the Problem 
+2. Draw a Diagram 
+3. Introduce Notation
+4. Create functions or equations
+5. Express in function of target parameter and get domain
+6. Find the absolute maximum or minimum value of f
+
+# Antiderivatives
+A function $F$ is called an antiderivative of $f$ on an interval $I$ if $F'(x)=f(x)$ for all $x$ in $I$.
+- The general antiderivative of $f$ on $I$ is $F(x)+C$, where $C$ is an arbitrary constant.
